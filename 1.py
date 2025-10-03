@@ -1,0 +1,13 @@
+text = input("Enter a word or sentence: ")
+
+print("\n--- String Operations ---")
+print("Original text:", text)
+print("Uppercase:", text.upper())
+print("Lowercase:", text.lower())
+print("Reversed:", text[::-1])
+print("First 3 characters:", text[:3])
+print("Last 3 characters:", text[-3:])
+print("Length of text:", len(text))
+print("Number of spaces:", text.count(" "))
+new_text = text.replace(" ", "_")
+print("Spaces replaced with underscores:", new_text)
